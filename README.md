@@ -1,1 +1,1 @@
-# ibm-cloud-intenship
+# ibm-cloud-internship
